@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/cryptokom-tech/little-worlds-spot-the-difference/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
 [![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/cryptokom-tech/little-worlds-spot-the-difference/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
 
-A complete spot-the-difference game for the [make.fun bounty](https://make.fun/c/best-spot-the-difference-game-20261215-0400): two near-identical hand-drawn pictures side by side, seven sneaky differences in each of three scenes, a countdown, a score with streak bonuses, hints, and synthesized sounds. Playable offline in a desktop browser from static files — keyboard and mouse, no network requests.
+A complete spot-the-difference game for the [make.fun bounty](https://make.fun/c/best-spot-the-difference-game-20261215-0400) ([bounty page](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)): two near-identical hand-drawn pictures side by side, seven sneaky differences in each of three scenes, a countdown, a score with streak bonuses, hints, and synthesized sounds. Playable offline in a desktop browser from static files — keyboard and mouse, no network requests.
 
 ## Play
 
